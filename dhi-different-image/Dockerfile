@@ -1,4 +1,4 @@
-FROM dhi.io/golang:1.25.6-alpine3.22-dev@sha256:1627f7982c2888a3ef84791328a6ee3b8891c16278673627b090740919915b0a AS builder
+FROM dhi.io/golang:1.25.7-alpine3.22-dev@sha256:032a55f40a0b91ae37fe9fbe261259f7cc99bb26153573286f4f57e14d43dead AS builder
 
 ARG VERSION=0.0.0
 
